@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jioh Shin | Economics Portfolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f9fb;
+            color: #243247;
+            line-height: 1.75;
+        }
+        nav {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        nav a {
+            margin-left: 20px;
+            color: #243247;
+            text-decoration: none;
+        }
+        header {
+            background: #172b4d;
+            color: white;
+            padding: 75px 8%;
+        }
+        header h1 {
+            font-size: 42px;
+            margin: 0;
+        }
+        header p {
+            color: #d4dfef;
+            font-size: 18px;
+        }
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 24px;
+        }
+        section {
+            margin-bottom: 45px;
+        }
+        h2 {
+            font-size: 26px;
+            border-bottom: 1px solid #d6dde6;
+            padding-bottom: 10px;
+        }
+        .project {
+            background: white;
+            border: 1px solid #dce3eb;
+            border-radius: 8px;
+            padding: 28px;
+            margin-top: 20px;
+        }
+        .project h3 {
+            margin-top: 0;
+            font-size: 21px;
+        }
+        .tags {
+            color: #64748b;
+            font-size: 14px;
+        }
+        .links a {
+            display: inline-block;
+            padding: 8px 15px;
+            margin: 5px 8px 5px 0;
+            border: 1px solid #172b4d;
+            border-radius: 4px;
+            color: #172b4d;
+            text-decoration: none;
+        }
+        .links a:hover {
+            background: #172b4d;
+            color: white;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            border-top: 1px solid #dce3eb;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <strong>Jioh Shin</strong>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/jioh-shin">GitHub</a>
+    </div>
+</nav>
+
+<header>
+    <h1>Jioh Shin</h1>
+    <p>Economics | Research | Data Analytics</p>
+</header>
+
+<main>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am interested in applied economics, causal inference,
+            and data-driven decision-making. My work focuses on
+            using economic theory and quantitative methods to
+            investigate real-world economic questions.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Selected Projects</h2>
+
+        <div class="project">
+            <h3>
+                Should Young Job Seekers Prioritize Large
+                Employers When Starting Their Careers?
+            </h3>
+
+            <p class="tags">
+                Causal Inference · Double Machine Learning · Python
+            </p>
+
+            <p>
+                This project examines whether starting a career at
+                a large establishment increases annual earnings
+                five years later, using NLSY97 data.
+            </p>
+
+            <p>
+                I applied Double Machine Learning, conducted
+                robustness and sensitivity analyses, and developed
+                an interactive dashboard to communicate the
+                findings and their uncertainty.
+            </p>
+
+            <p>
+                The estimated earnings effect was 1,923.56 USD,
+                with a 95% confidence interval of
+                [-3,068.91, 6,916.02] USD.
+                The findings were inconclusive.
+            </p>
+
+            <div class="links">
+                <a href="https://github.com/jioh-shin/econ5200-final-project">
+                    GitHub Repository
+                </a>
+                <a href="https://econ5200-career-earnings.streamlit.app/">
+                    Interactive Dashboard
+                </a>
+                <a href="https://youtu.be/5xNnPhgsibw">
+                    Presentation
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    &copy; 2026 Jioh Shin
+</footer>
+
+</body>
+</html>
